@@ -7,33 +7,33 @@ const projects = [
     title: "Test Automation Framework using Playwright",
     description: "Designed and implemented a comprehensive test automation framework using Playwright with C#, integrating with Report portal to view and see the logs.",
     technologies: ["Playwright", "C#","Report Portal"],
-    github: "https://github.com/Fazil-Vallooran/PlaywrightTestFramework",
-    image: "https://opengraph.githubassets.com/1/Fazil-Vallooran/PlaywrightTestFramework",
+    github: "https://github.com/fazil-v/PlaywrightTestFramework",
+    image: "https://opengraph.githubassets.com/1/fazil-v/PlaywrightTestFramework",
     featured: true
   },
   {
     title: "Test Automation Framework using Selenium", 
     description: "Developed a robust regression testing framework using Selenium with Java and TestNG, and integrated it with Report Portal for detailed logging and reporting.",
     technologies: ["Selenium", "Java", "TestNG", "Report Portal"],
-    github: "https://github.com/Fazil-Vallooran/seleniumframework",
-    image: "https://opengraph.githubassets.com/1/Fazil-Vallooran/seleniumframework",
+    github: "https://github.com/fazil-v/seleniumframework",
+    image: "https://opengraph.githubassets.com/1/fazil-v/seleniumframework",
     featured: true
   },
   {
     title: "Tic Tac Toe Game",
     description: "Developed a Tic Tac Toe game using JavaScript, HTML, and CSS, implementing AI algorithms for single-player mode.",
     technologies: ["JavaScript", "HTML", "CSS"],
-    github: "https://github.com/Fazil-Vallooran/tic-tac-toe",
-    image: "https://opengraph.githubassets.com/1/Fazil-Vallooran/tic-tac-toe",
+    github: "https://github.com/fazil-v/tic-tac-toe",
+    image: "https://opengraph.githubassets.com/1/fazil-v/tic-tac-toe",
     featured: false
   },
   {
     title: "Personal Portfolio",
     description: "A personal portfolio showcasing my projects and skills, built with Next.js and Tailwind CSS.",
     technologies: ["Next.js", "Tailwind CSS", "React"],
-    github: "https://github.com/Fazil-Vallooran/my-portfolio",
-    demo: "https://mfazil.com",
-    image: "https://opengraph.githubassets.com/1/Fazil-Vallooran/my-portfolio",
+    github: "https://github.com/fazil-v/my-portfolio",
+    demo: "https://v1.mfazil.com/",
+    image: "https://opengraph.githubassets.com/1/fazil-v/my-portfolio",
     featured: false
   }
 ];

@@ -10,9 +10,9 @@ const jobs = [
     title: "Software Quality Analyst",
     duration: "April 2025 – Present",
     points: [
-      "Designed and implemented a new test automation framework using Playwright with C#, converting over 95% of manual test scenarios into automated tests.",
+      "Designed and implemented a test automation framework using Playwright with C#.",
       "Integrated automation jobs into TeamCity and maintained detailed logs in Report Portal for traceability and reporting.",
-      "Developed a robust regression testing framework, reducing regression time from 5 days to 1.5 days and accelerating release cycles.",
+      "Developed a regression testing framework to support release cycles.",
       "Designed and executed automated API test suites using JavaScript in Postman, ensuring robust end-to-end API functionality and system reliability through comprehensive testing.",
     ],
   },
@@ -33,8 +33,8 @@ const jobs = [
     title: "Test Engineer",
     duration: "July 2022 – July 2024",
     points: [
-      "Contributed to a leading freight transportation service provider by managing and restructuring over 200 automation scenarios in Selenium with Jenkins integration.",
-      "Improved automation pass rates from 46% to 87% through script restructuring and optimization.",
+      "Maintained and restructured Selenium automation scenarios with Jenkins integration.",
+      "Improved automation reliability through script restructuring and optimization.",
       "Implemented QA processes across Scrum teams, including test quality metrics that reduced production defects and improved workflows.",
     ],
   },
@@ -96,7 +96,7 @@ const WorkExperience = () => {
               <h3 className="text-lg font-semibold">
                 {jobs[activeIndex].title}{" "}
                 <span className="text-accent">
-                  @ {jobs[activeIndex].position}
+                  @ {jobs[activeIndex].company}
                 </span>
               </h3>
               <p className="text-sm text-gray-400 mb-4">
@@ -120,6 +120,7 @@ const WorkExperience = () => {
           return (
             <div key={index} className="border border-gray-700 rounded-lg">
               <button
+                aria-expanded={isOpen}
                 onClick={() => setOpenMobileIndex(isOpen ? null : index)}
                 className="w-full px-4 py-2 text-left text-accent font-mono bg-primary"
               >

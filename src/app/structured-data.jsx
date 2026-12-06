@@ -7,11 +7,11 @@ export const structuredData = {
     "@type": "Organization",
     "name": "Infosys Ltd"
   },
-  "url": "https://mfazil.com",
-  "image": "https://mfazil.com/Fazil.jpeg",
+  "url": "https://v1.mfazil.com",
+  "image": "https://v1.mfazil.com/Fazil.jpeg",
   "sameAs": [
     "https://www.linkedin.com/in/fazil-v/",
-    "https://github.com/Fazil-Vallooran",
+    "https://github.com/fazil-v",
     "https://www.instagram.com/_fazil.v_/",
     "https://dev.to/fazil-v",
     "https://medium.com/@fazil-v",
@@ -27,5 +27,5 @@ export const structuredData = {
     "TestNG",
     "API Testing"
   ],
-  "description": "Experienced Software Quality Analyst with 3+ years at Infosys. Expert in test automation with Playwright, Selenium, and C#."
+  "description": "Archived portfolio of Software Quality Analyst Mohammed Fazil. Expert in test automation with Playwright, Selenium, and C#."
 };

@@ -14,9 +14,9 @@ Design inspired by [brittany chiang](https://v4.brittanychiang.com) as well as [
 
 ## 🛠️ Technologies Used
 
-- **Frontend**: Next.js 15, React 18, TypeScript
+- **Frontend**: Next.js 16, React 19, JavaScript and TypeScript
 - **Styling**: Tailwind CSS, Framer Motion
-- **Performance**: Vercel Analytics, Image Optimization
+- **Performance**: Next.js image optimization
 - **Development**: ESLint, PostCSS
 - **Deployment**: Vercel
 
@@ -36,19 +36,19 @@ my-portfolio/
 
 ## 🔗 Live Demo
 
-[https://mfazil.com](https://mfazil.com)
+[https://v1.mfazil.com](https://v1.mfazil.com)
 
 ## 📝 Getting Started
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/Fazil-Vallooran/my-portfolio.git
+   git clone https://github.com/fazil-v/my-portfolio.git
    cd my-portfolio
    ```
 
 2. **Install dependencies**
    ```bash
-   npm install
+   npm ci
    ```
 
 3. **Start the development server**
@@ -66,11 +66,5 @@ my-portfolio/
 - [LinkedIn](https://www.linkedin.com/in/fazil-v/)
 - [Email](mailto:fazilvallooran@gmail.com)
 - [Portfolio Website](https://mfazil.com)
-
-## 📄 License
-
-This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
-
----
 
 Thank you for visiting my portfolio! Feel free to explore, provide feedback, or connect.

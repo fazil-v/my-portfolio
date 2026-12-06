@@ -3,27 +3,32 @@
 import MainLayout from "../Components/layout/MainLayout";
 import Particles from "../Components/particles";
 import "./globals.css";
-import { Inter } from "next/font/google";
+import localFont from "next/font/local";
 
-const inter = Inter({ subsets: ["latin"] });
+const inter = localFont({
+  src: "../../public/fonts/InterVariable.woff2",
+  weight: "100 900",
+  variable: "--font-inter",
+  display: "swap",
+});
 
 export const metadata = {
-  metadataBase: new URL('https://mfazil.com'),
+  metadataBase: new URL('https://v1.mfazil.com'),
   title: {
-    default: "Mohammed Fazil - Software Quality Analyst",
+    default: "Mohammed Fazil | Portfolio v1",
     template: "%s | Mohammed Fazil"
   },
-  description: "Experienced Software Quality Analyst with 3+ years at Infosys. Expert in test automation with Playwright, Selenium, and C#. Building quality into software through comprehensive testing strategies.",
+  description: "Archived portfolio of Software Quality Analyst Mohammed Fazil. Expert in test automation with Playwright, Selenium, and C#. Building quality into software through comprehensive testing strategies.",
   keywords: ["Mohammed Fazil", "Software QA", "Test Automation", "Playwright", "Selenium", "Quality Analyst", "Infosys"],
-  authors: [{ name: "Mohammed Fazil", url: "https://mfazil.com" }],
+  authors: [{ name: "Mohammed Fazil", url: "https://v1.mfazil.com" }],
   creator: "Mohammed Fazil",
   publisher: "Mohammed Fazil",
   robots: {
-    index: true,
-    follow: true,
+    index: false,
+    follow: false,
     googleBot: {
-      index: true,
-      follow: true,
+      index: false,
+      follow: false,
       'max-video-preview': -1,
       'max-image-preview': 'large',
       'max-snippet': -1,
@@ -32,9 +37,9 @@ export const metadata = {
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://mfazil.com",
+    url: "https://v1.mfazil.com",
     title: "Mohammed Fazil - Software Quality Analyst",
-    description: "Experienced Software Quality Analyst with 3+ years at Infosys. Expert in test automation with Playwright, Selenium, and C#.",
+    description: "Archived portfolio of Software Quality Analyst Mohammed Fazil. Expert in test automation with Playwright, Selenium, and C#.",
     siteName: "Mohammed Fazil Portfolio",
     images: [
       {
@@ -48,7 +53,7 @@ export const metadata = {
   twitter: {
     card: "summary_large_image",
     title: "Mohammed Fazil - Software Quality Analyst",
-    description: "Experienced Software Quality Analyst with 3+ years at Infosys. Expert in test automation with Playwright, Selenium, and C#.",
+    description: "Archived portfolio of Software Quality Analyst Mohammed Fazil. Expert in test automation with Playwright, Selenium, and C#.",
     images: ["/Fazil.jpeg"],
   },
 };
@@ -61,7 +66,7 @@ const RootLayout = ({ children }) => (
       <meta name="viewport" content="width=device-width, initial-scale=1.0" />
       <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     </head>
-    <body className={`${inter.className} h-full min-h-screen bg-gradient-to-b from-[#0a1833] to-[#142042] text-[#bfcbe6]`}>
+    <body className={`${inter.className} ${inter.variable} h-full min-h-screen bg-gradient-to-b from-[#0a1833] to-[#142042] text-[#bfcbe6]`}>
       <Particles quantity={80} />
       <MainLayout>{children}</MainLayout>
     </body>

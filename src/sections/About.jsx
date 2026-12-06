@@ -21,7 +21,7 @@ const About = () => (
         </h2>
         <div className="space-y-4 md:space-y-5 text-sm md:text-base text-secondary">
           <p>
-            Hello! My name is Mohammed Fazil. I’m a Software QA with 3 years of experience at <a href="https://www.infosys.com/" className="text-[#2bb3a6] underline font-semibold">Infosys Limited.</a> I’ve worked on a variety of intiatives, ensuring quality, functionality, and reliability across multiple platforms and environments. I focus on designing and executing test strategies that ensure the functionality, performance, and accessibility of modern web applications across devices and platforms.
+            Hello! My name is Mohammed Fazil. I’m a Software QA with experience at <a href="https://www.infosys.com/" className="text-[#2bb3a6] underline font-semibold">Infosys Limited.</a> I’ve worked on a variety of initiatives, ensuring quality, functionality, and reliability across multiple platforms and environments. I focus on designing and executing test strategies that ensure the functionality, performance, and accessibility of modern web applications across devices and platforms.
           </p>
           <p>
             Outside of work, I enjoy exploring the latest technologies and like to experiment with them to better understand how they work in real-world scenarios.
